@@ -36,10 +36,10 @@ A NIST ACVP cryptographic algorithm validation system. **My part:** FIPS 203 (ML
 
 ## Skills
 
-**Languages:** Python, C, Java
-**AI / Data:** OpenCV, MediaPipe, XGBoost, scikit-learn, pandas
-**Tools:** Git, Docker, Linux, FastAPI
-**Cryptography:** searchable encryption (PEKS, PAEKS), ML-KEM (FIPS 203)
+- **Languages:** Python, C, Java
+- **AI / Data:** OpenCV, MediaPipe, XGBoost, scikit-learn, pandas
+- **Tools:** Git, Docker, Linux, FastAPI
+- **Cryptography:** searchable encryption (PEKS, PAEKS), ML-KEM (FIPS 203)
 
 ## Contact
 
